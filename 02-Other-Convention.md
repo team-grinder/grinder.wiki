@@ -12,13 +12,16 @@
 - 자신의 Pull Request는 스스로 merge 한다.
 
 ### 🧷branch 규칙
+```
+commit tag name/jira티켓넘버_기능
+```
 - 추가 기능 작업 시 develop 브랜치에서 항상 분기하여 feature 브랜치를 생성한다.
 - 생성된 feature 브랜치의 수명은 되도록 짧게 가져간다.(자주 push하고 생성)
 - 항상 develop은 Pull Request를 통해 merge한다.
 - QA중 버그가 발생할 시, 기존의 규칙대로 feature를 생성하거나, hotfix 브랜치를 생성한다.(특별히 구분하진 않는다.)
 
-## 🚨Issue/Pull Request Convention
-### Issue
+## 🚨Jira/Pull Request Convention
+### Jira
 - 우측 담당자(Assignees) 탭을 활용하여 명시한다.
 - Task list 기능을 적극 활용한다.
 - 기능에 관련된 Issue라면 Github Project와 PR과 연동하여 진행상황을 공유한다.
@@ -65,5 +68,5 @@ Body와 Subject는 빈 줄을 반드시 추가하다.
 Footer
 선택사항이며, 이슈 ID를 작성한다.
 
-Resolves: #123
+Resolves: KAN-13
 ```
