@@ -13,7 +13,7 @@
 
 ### 🧷branch 규칙
 ```
-tag name/대분류 기능/jira티켓넘버_시작날짜_소분류 기능
+feature/tag name/jira티켓넘버_시작날짜_소분류 기능
 ```
 - 추가 기능 작업 시 develop 브랜치에서 항상 분기하여 feature 브랜치를 생성한다.
 - 생성된 feature 브랜치의 수명은 되도록 짧게 가져간다.(자주 push하고 생성)
